@@ -323,5 +323,5 @@ formGeneratorAgent();
 
 
 ```sh
-docker run --name my-postgres -e POSTGRES_PASSWORD=mi_contraseña -p 5432:5432 -d pgvector/pgvector:0.8.1-pg18-trixie
+docker run --name my-postgres -e POSTGRES_PASSWORD=mi_contraseña -p 5432:5432 -d pgvector/pgvector:0.8.1-pg18-trixie 
 ```
