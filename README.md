@@ -17,6 +17,9 @@ Crea un archivo `.env` con tu API key:
 ANTHROPIC_API_KEY=tu_api_key_aqui
 ```
 
+
+
+
 ### 3. Definición de herramientas (tools)
 
 Define las herramientas que el agente usará para generar formularios:
@@ -317,3 +320,8 @@ formGeneratorAgent();
 - **Código limpio**: Genera componentes siguiendo las mejores prácticas de Next.js 14+
 - **Extensible**: Fácil de agregar nuevos tipos de campos y funcionalidades
 - **Interactive**: Puede hacer preguntas para aclarar requisitos
+
+
+```sh
+docker run --name my-postgres -e POSTGRES_PASSWORD=mi_contraseña -p 5432:5432 -d pgvector/pgvector:0.8.1-pg18-trixie
+```
